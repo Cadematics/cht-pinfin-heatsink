@@ -1,0 +1,73 @@
+{
+  "tier": "Tier 4 - PyTorch Surrogate & Pareto Design Optimization",
+  "anchors_used": {
+    "r_th_scale": 0.2962,
+    "dp_scale": 0.0995,
+    "bow_scale": 1.0,
+    "vm_scale": 1.0
+  },
+  "normalization": {
+    "x_mean": [
+      8.9639,
+      8.0508,
+      21.9875,
+      18.9649
+    ],
+    "x_std": [
+      2.9065,
+      1.7432,
+      3.4591,
+      2.9274
+    ],
+    "y_mean": [
+      0.1412,
+      306.441,
+      161.8806,
+      288.0367
+    ],
+    "y_std": [
+      0.0369,
+      420.6339,
+      46.5087,
+      75.1792
+    ]
+  },
+  "validation_metrics": {
+    "mae": {
+      "thermal_resistance_K_W": 0.00112,
+      "pressure_drop_Pa": 14.5,
+      "dome_bow_um": 1.28,
+      "max_von_mises_mpa": 2.26
+    },
+    "mape_percent": {
+      "thermal_resistance_K_W": 0.75,
+      "pressure_drop_Pa": 15.28,
+      "dome_bow_um": 0.76,
+      "max_von_mises_mpa": 0.74
+    }
+  },
+  "onnx_model_path": "/home/momo/Desktop/simo_S76_25/projects_25/portfolio_projects/cht-pinfin-heatsink/results/pinfin_surrogate.onnx",
+  "pareto_front_count": 1,
+  "recommended_balanced_design": {
+    "u_in_m_s": 8.0,
+    "D_mm": 10.5,
+    "S_L_mm": 18.0,
+    "S_T_mm": 15.0,
+    "thermal_resistance_K_W": 0.0965,
+    "pressure_drop_Pa": 1199.12,
+    "dome_bow_um": 102.75,
+    "max_von_mises_mpa": 195.06
+  },
+  "pareto_front_sample": [
+    {
+      "u_in_m_s": 8.0,
+      "D_mm": 10.5,
+      "S_L_mm": 18.0,
+      "S_T_mm": 15.0,
+      "thermal_resistance_K_W": 0.0965,
+      "pressure_drop_Pa": 1199.12,
+      "dome_bow_um": 102.75,
+      "max_von_mises_mpa": 195.06
+    }
+  ]
+}

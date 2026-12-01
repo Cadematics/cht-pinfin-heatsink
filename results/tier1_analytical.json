@@ -1,0 +1,21 @@
+{
+  "tier": "Tier 1 - Analytical Staggered Pin-Fin & Thermo-Elastic Baseline",
+  "thermal_hydraulics": {
+    "total_heat_W": 243.0,
+    "Re_D_inlet": 4097.3,
+    "Re_D_max": 7375.2,
+    "u_max_m_s": 14.4,
+    "Nu_D": 53.41,
+    "h_conv_W_m2K": 173.57,
+    "pin_fin_efficiency": 0.9097,
+    "outlet_bulk_temp_K": 308.77,
+    "mean_baseplate_temp_K": 414.92,
+    "thermal_resistance_K_W": 0.4829,
+    "pressure_drop_Pa": 162.41
+  },
+  "thermo_mechanics": {
+    "mean_temp_rise_K": 116.77,
+    "ideal_biaxial_clamped_stress_MPa": 341.54,
+    "estimated_dome_bow_um": 61.54
+  }
+}

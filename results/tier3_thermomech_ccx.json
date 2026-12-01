@@ -1,0 +1,20 @@
+{
+  "tier": "Tier 3 - CalculiX Thermo-Mechanical Structural Analysis",
+  "openfoam_time_step": "400",
+  "source_field_path": "/home/momo/Desktop/simo_S76_25/projects_25/portfolio_projects/cht-pinfin-heatsink/cases/tier2_cht/400/solid/T",
+  "solid_temp_mean_K": 332.91,
+  "mapped_temp_range_K": [
+    327.06,
+    335.83
+  ],
+  "c3d4_nodes": 5330,
+  "c3d4_elements": 17750,
+  "flipped_elements": 0,
+  "min_tet_det": 9.921967844155992e-10,
+  "ccx_metrics": {
+    "max_uy_um": 24.7,
+    "max_u_mag_um": 24.75,
+    "max_von_mises_mpa": 121.39
+  },
+  "ccx_input_file": "/home/momo/Desktop/simo_S76_25/projects_25/portfolio_projects/cht-pinfin-heatsink/cases/tier3_ccx/pinfin_thermomech.inp"
+}

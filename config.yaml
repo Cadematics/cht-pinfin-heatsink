@@ -1,0 +1,42 @@
+project:
+  name: "Staggered 3x3 Copper Pin-Fin Heat Sink CHT + Thermo-Structural Benchmark"
+  hardware: "System76 Lemur Pro (CPU-only, Ubuntu 24.04)"
+
+geometry:
+  base_length_m: 0.090        # X (streamwise)
+  base_width_m: 0.060         # Z (transverse)
+  base_thickness_m: 0.005     # Y (vertical)
+  duct_width_m: 0.060         # Z
+  duct_height_m: 0.045        # Y (5 mm base + 35 mm pin + 5 mm tip clearance)
+  duct_length_m: 0.210        # 50 mm upstream + 90 mm heatsink + 70 mm wake
+  heatsink_x_start_m: 0.050
+  pin_diameter_m: 0.008
+  pin_height_m: 0.035
+  pitch_streamwise_m: 0.022   # SL (3 rows: x = 73, 95, 117 mm)
+  pitch_transverse_m: 0.018   # ST (3 pins/row, staggered by ST/2 = 9 mm on row 2)
+  n_rows: 3
+  n_cols: 3
+
+fluid:
+  name: "Air at 298.15 K"
+  inlet_velocity_m_s: 8.0
+  inlet_temp_k: 298.15
+  density_kg_m3: 1.184
+  kinematic_viscosity_m2_s: 1.562e-5
+  thermal_conductivity_w_mk: 0.0260
+  specific_heat_j_kgk: 1007.0
+  prandtl: 0.707
+
+solid:
+  name: "Copper C11000"
+  density_kg_m3: 8940.0
+  thermal_conductivity_w_mk: 391.0
+  specific_heat_j_kgk: 385.0
+  youngs_modulus_pa: 117.0e9
+  poissons_ratio: 0.34
+  thermal_expansion_1_k: 16.5e-6
+  yield_strength_mpa: 250.0
+  reference_temp_k: 298.15
+
+loads:
+  base_heat_flux_w_m2: 45000.0  # 4.5 W/cm^2 -> 243 W over 0.090 x 0.060 m

@@ -1,0 +1,29 @@
+{
+  "Tier 1 (Analytical Zukauskas + Kirchhoff)": {
+    "T_base_mean_K": 414.92,
+    "R_th_K_W": 0.4829,
+    "dP_Pa": 162.41,
+    "dome_bow_um": 61.54,
+    "max_stress_MPa": 341.54
+  },
+  "Tier 2/3 (OpenFOAM t=400 + CalculiX)": {
+    "T_base_mean_K": 332.91,
+    "T_range_K": [
+      327.06,
+      335.83
+    ],
+    "R_th_K_W": 0.143,
+    "dome_bow_um": 24.7,
+    "max_stress_MPa": 121.39
+  },
+  "Tier 4 (PyTorch/ONNX Balanced Optimum)": {
+    "u_in_m_s": 8.0,
+    "D_mm": 10.5,
+    "S_L_mm": 18.0,
+    "S_T_mm": 15.0,
+    "thermal_resistance_K_W": 0.0965,
+    "pressure_drop_Pa": 1199.12,
+    "dome_bow_um": 102.75,
+    "max_von_mises_mpa": 195.06
+  }
+}

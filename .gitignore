@@ -1,0 +1,35 @@
+# Byte-compiled / cache / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# OpenFOAM runtime, mesh, and log artifacts
+cases/tier2_cht/[0-9]*/
+cases/tier2_cht/constant/polyMesh/
+cases/tier2_cht/constant/*/polyMesh/
+cases/tier2_cht/postProcessing/
+cases/tier2_cht/log.*
+cases/tier2_cht/*.foam
+*.OpenFOAM
+
+# CalculiX mesh and solver scratch files
+cases/tier3_ccx/*.msh
+cases/tier3_ccx/*.dat
+cases/tier3_ccx/*.frd
+cases/tier3_ccx/*.sta
+cases/tier3_ccx/*.cvg
+cases/tier3_ccx/*.eig
+cases/tier3_ccx/*.out
