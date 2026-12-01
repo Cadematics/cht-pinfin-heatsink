@@ -30,10 +30,10 @@ Benchmark comparison artifacts are saved to `results/cross_tier_comparison.json`
 source /usr/lib/openfoam/openfoam2606/etc/bashrc
 
 # 2. Run Tier 3 thermo-mechanical structural solve (uses latest OpenFOAM solid/T)
-python3 src/tier3_thermomech_ccx.py
+python src/tier3_thermomech_ccx.py
 
 # 3. Train & export Tier 4 PyTorch/ONNX surrogate
-python3 src/tier4_surrogate.py
+python src/tier4_surrogate.py
 
 # 4. Parse .frd metrics and generate cross-tier comparison JSON & chart
-MPLBACKEND=Agg python3 src/compare_tiers.py
+MPLBACKEND=Agg python src/compare_tiers.py
